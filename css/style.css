@@ -1,0 +1,825 @@
+*{
+ padding: 0;
+ margin: 0;
+ box-sizing: border-box;
+}
+body{
+    direction: rtl;
+}
+.home-page{
+    width: 100%;
+    height: 100vh;
+}
+header,main,.pages-dropdown{
+   display: flex;
+    justify-content: space-around; 
+     width: 100%; 
+}
+header{
+    height:35px;
+    background-color: #8c6a48;
+    border-bottom: 1px solid rgba(153, 109, 81, 0.905);
+    align-items: center;
+    position: relative;
+}
+li{
+    list-style: none;
+}
+ a{
+    text-decoration: none;
+}
+.left-header,.right-header{
+    display: flex;
+}
+.right-header i,.icons-main i{
+    font-size: 18px;
+   margin-left: 35px;
+   color: #fff;
+}
+.right-header i,.icons-main i,header li a{
+      font-size: 18px;
+   color: #fff;
+}
+header li a{
+    padding-left:30px;
+}
+.right-header i:hover{
+    color: #cebca5 ;
+}
+.icons-main i,.main-h2{
+ color:#5b4636;
+}
+header a{
+    position: relative;
+}
+header a::before{
+    position: absolute;
+    content: " ";
+    width: 2px;
+    height: 0;
+    bottom: 0;
+    left: 25px;
+    background-color: #cebca5;
+   visibility: hidden;
+}
+header a:hover::before{
+     width: 2px;
+    height: 100%;
+  visibility: visible;
+    transition: 2s;
+}
+header a::after{
+    position: absolute;
+    content: " ";
+    width: 2px;
+    height: 0;
+    top: 0;
+    right:-10px;
+    background-color: #cebca5;
+    visibility: hidden;
+}
+header a:hover::after{
+    width: 2px;
+    height: 100%;
+    visibility: visible;
+    transition: 2s;
+}
+main{
+    height: 13%;
+    padding-top: 35px;
+    background-color:#e6d3b3;
+    color:#5b4636;
+}
+.main-h2,.shop-h2{
+font-size: 38px;
+}
+main li a ,.shop-page li a{
+    color:#5b4636;
+}
+.middle-main ,nav,.hero-section,.products,.products-section,.shop-section,.like-section,.latest-news-section,.page-icons-section,.footer-links,.footer-logo{
+    display: flex;
+    justify-content: space-between;
+}
+.middle-main li,.shop-page li{
+    font-size: 25px;
+    padding:10px ;
+    margin:0 5px 20px 5px;
+    position: relative;
+}
+.middle-main li::after{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: 2px solid   #faf6f2;
+    border-left: transparent;
+    border-right: transparent;
+    transform-origin: left;
+    transform: scaleX(0);
+    transition: 1s;
+}
+.middle-main li:hover::after{
+    transform: scaleX(1);
+}
+.middle-main li::before{
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: 2px solid #faf6f2;
+    border-top: transparent;
+    border-bottom: transparent;
+    transform-origin: top;
+    transform: scaley(0);
+    transition: 1s;
+}
+.middle-main li:hover::before{
+    transform: scaley(1);
+}
+.pages-dropdown li:hover::after ,.pages-dropdown li:hover::before{
+display: none;
+}
+.main-logo{
+    position: relative;
+}
+.main-logo img{
+    border-radius: 50%;
+    position: absolute;
+    top:-55px;
+    left:80px;
+}
+.list-dropdown{
+    position: relative;
+}
+.pages-dropdown{
+    width: 280px;
+    height: 290px;
+     background-color:#c39f73;
+    border-radius: 10px;
+    padding-top: 20px;
+     display: none;
+     position: absolute;  
+}
+.pages-dropdown li{
+    padding-bottom: 1px;
+    transition: .3s;
+}
+.list-dropdown:hover .pages-dropdown{
+    display:flex;
+     z-index: 3;
+}
+.pages-dropdown li a{
+    color: #fff;
+}
+.pages-dropdown li:hover{
+    transform: scale(1.05);
+}
+.pages-list-title,.blog-list-title{
+    color: #e9e6e6;
+    border-bottom: 1px dashed ;
+    width:75px;  
+    margin: 10px;
+}
+.icons-main i{
+    font-size: 25px;
+    position: relative;
+}
+.icons-main i:hover{
+    color: #ac8551 ;
+}
+.zero-cart{
+    font-size: 15px;
+    width: 20px;
+    height: 20px;
+    background-color: rgb(218, 10, 10);
+   color: rgb(248, 248, 248);
+    border-radius: 50%;
+    position: absolute;
+    top:-18px;
+    left: 3px;
+    padding: 3px 5px;
+}
+.offer-bar{
+    width: 100%;
+    height:30px;
+    background-color: #c19a6b;
+   text-align: center;
+   padding-top: 5px;
+   color: #fff;
+   font-size: 22px;
+   word-spacing: 2px;
+   position: relative;
+   z-index: 2;
+}
+.sec1-p{
+    animation: change 3s infinite;
+    position: absolute;
+    right: 0;
+    left: 80px;
+}
+@keyframes change{
+    0%{right:0;}
+    100%{left: 0;}
+}
+.sec1-p:hover{
+    animation-play-state: paused;
+}
+.sec1-p span{
+    color:#ffd700;
+    font-weight: bold;
+    padding:0 7px;
+}
+.sec1-p a{
+    text-decoration: underline;
+    color:#5b4636;
+   padding: 0 15px;
+   font-size: 22px;
+   transition: .3s;
+}
+.sec1-p a:hover{
+color: #c8c6c3;
+word-spacing: 8px;
+}
+.hero-section,.products,.shop-page,.like-page{
+    width:100%;
+    height: 100vh;
+    background-color: #faf6f2;
+}
+.sec2-text{
+    margin:200px 200px 0 0;
+}
+.sec2-h3{
+    font-size: 26px;
+    color: #b5835a;
+   font-weight: 500;
+   font-style: italic;
+}
+.sec2-h1{
+    font-size: 45px;
+    color: #693f28;
+    margin: 30px 0;
+}
+.sec2-p{
+    font-size: 17px;
+    color: #6b5347;
+    white-space: 2px;
+    width: 500px;
+}
+.sec2-btn{
+    padding: 19px 42px;
+    margin-top: 50px;
+    background-color: #c8a27a;
+    color: #fff;
+   border-radius:25px;
+   border: none;
+}
+.sec2-btn a{
+    color: #fff;
+    font-size: 20px;
+    word-spacing: 2px;
+}
+.sec2-btn:hover,.latest-news-img:hover{
+    opacity: .7;
+    transform: scale(1.03);
+}
+.sec2-img {
+    width: 30%;
+    height: 100%;
+    position: relative;
+}
+.sec2-img img{
+    position: absolute;
+    width: 690px;
+    height: 620px;
+    left:10px;
+}
+.products{
+    height: 75vh;
+}
+.products-container,.shop-container,.customer-container,.like-container,.latest-news-container,.page-icons-container{
+    width: 80%;
+    margin: auto;
+}
+.products-section,.shop-section,.customer-section,.like-section,.latest-news-section,.page-icons-section{
+    position: relative;
+    width: 100%; 
+}
+.products-overlay{
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    background-color:rgba(9, 6, 1, 0.5);
+    visibility: hidden;
+}
+.products-item{
+    width:32%;
+    background-size: cover;
+    height: 490px;
+    border-radius: 10px;
+    position: relative;
+    transition: 1s;
+}
+.item1{
+ background-image: url(../imags/روايات.jpg);
+}
+.item2{
+     background-image: url(../imags/كتب\ دينية.jpg);
+}
+.item3{
+     background-image: url(../imags/كتب\ اطفال.jpg);
+}
+.product-h2{
+    font-size: 50px;
+    font-weight:500;
+   color:#f3e3cb;
+    position: absolute;
+    bottom: 45px;
+   right: 130px;
+   visibility: hidden;
+}
+.products-item:hover{
+    transform: scale(1.03);
+    transition: 1s;
+}
+.products-item a{
+    text-decoration: underline;
+    font-size: 30px;
+    color: #ad864f; 
+   position: absolute;
+   bottom: 0;
+   right: 150px;
+   visibility: hidden;
+}
+.products-item:hover .products-link{
+    visibility: visible;
+    bottom: 20px;
+    transition: 2s;
+}
+.products-item:hover .product-h2 {
+   bottom: 55px;
+   transition: 2s;
+   visibility: visible;
+}
+.products-item:hover  .products-overlay{
+    visibility: visible;
+}
+.shop-header{
+    width: 80%;
+    height: 8%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid #8c6a48;
+}
+.shop-h2,.left-angle,.right-angle,.like-h2{
+color: #693f28;
+}
+.left-angle,.right-angle{
+    position: absolute;
+   top:200px;
+   font-size: 45px;
+}
+.right-angle{
+    right: -40px;
+}
+.left-angle{
+right: 101%;
+}
+.shop-section{
+    margin-top: 10%;
+}
+.shop-item,.like-items,.latest-news-item{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 23%;
+    height: 500px;   
+}
+.shop-item,.like-items{
+text-align: center;
+}
+.shop-item-img,.like-item-img{
+    width: 100%;
+    height: 85%;
+   position: relative;
+   margin: auto;
+   transition: all 1s;
+   background-size: cover;
+   perspective: 600px;
+}
+.shop-item4{
+    background-image: url(../imags/book1.jpg);
+}
+.shop-item3{
+    background-image: url(../imags/كتاب\ العادات\ الذرية.jpg); 
+}
+.shop-item2{
+    background-image: url(../imags/لانك\ الله.jpg); 
+}
+.shop-item1{
+      background-image: url(../imags/ستاخذني\ الايام.jpg);
+}
+.shop-item-img::after{
+    position: absolute;
+    content: "";
+    width: 100%;
+    height: 100%;
+    top:0;
+    left: 0;
+    background-size: cover;
+   transform: rotateY(180deg);
+   backface-visibility: hidden;
+   transition: all 1s;
+   transform-style: preserve-3d;
+}
+.shop-item-img:hover::after{
+    transform: rotateY(0deg);
+}
+.shop-item1::after{
+    background-image: url(../imags/اقباس1.jpg)
+}
+.shop-item2::after{
+    background-image: url(../imags/اقتباس3.jpg)
+}
+.shop-item3::after{
+    background-image: url(../imags/اقتباس5.jpg)
+}
+.shop-item4::after{
+    background-image: url(../imags/اقتباس4.jpg)
+}
+
+.shop-item-price,.like-item-price{
+    color: #ac8551;
+    margin: 15px 60px;
+    font-size: 18px;
+}
+.shop-item-price span,.like-item-price span{
+    text-decoration: line-through;
+    margin-left: 10px;
+}
+.shop-item-name,.like-item-name{
+    color: #553220;
+    margin: 20px 30px;
+    font-size: 28px;
+}
+.item-icons{
+    width: 180px;
+    height: 50px;
+    background-color: #f8eee5;
+    position: absolute;
+    left: 60px;
+    bottom: 50px;
+    visibility: hidden;
+    text-align: center;
+    border-radius: 20px;
+    z-index: 1;
+}
+.item-icons i{
+    font-size: 25px;
+   color: #8c6a48;
+   width: 57px  ;
+   height: 49px;
+   padding-top: 15px;
+}
+.shop-item-img:hover .item-icons{
+ visibility: visible;
+ transition: 2s;
+}
+.item-icons i:hover{
+    background-color: #b99560;
+    color: #f3e8d8;
+}
+.customer-testimonial,.latest-news-page{
+    width: 100%;
+    height: 500px;
+    background-color:#f6efe8;
+    box-shadow:0 1px 14px 1px rgb(90, 44, 2);
+     color: #5c4033;
+}
+.customer-container{
+    text-align: center;
+}
+.customer-testimonial-h2{
+    font-size: 50px;
+    padding: 45px 0 100px 0;
+}
+.customer-testimonial-p{
+    width: 60%;
+    margin: auto;
+    font-size: 32px;
+    color:#744a44 ;
+}
+.user{
+   margin: 40px 600px 0 0;
+   display: flex;
+   align-items: center;
+}
+.customer-img{
+    border-radius: 50%;
+    margin-left: 20px;
+}
+.user-name{
+ font-size: 28px;
+}
+.user-role{
+    margin-top: 10px;
+    font-size: 23px;
+    color: #baab9a;
+}
+.like-page{
+    margin-top: 8px;
+    text-align: center;
+}
+.like-h2,.latest-news-h2{
+    padding-top: 120px;
+    font-size: 50px;
+}
+.like-section{
+    margin-top: 5%;
+}
+.like-item1{
+     background-image: url(../imags/في\ قلبي\ انثى\ عبرية.jpg) 
+}
+.like-item2{
+    background-image: url(../imags/جورج\ اورويل.jpg)
+}
+.like-item3{
+    background-image: url(../imags/كتاب\ قوانين\ التسخير.jpg);
+}
+.like-item4{
+    background-image: url(../imags/ستاخذني\ الايام.jpg)
+}
+.like-item-img::after{
+    position: absolute;
+    content: "";
+    width: 100%;
+    height: 0;
+    top:0;
+    left: 0;
+    background-size: cover;
+   visibility: hidden;
+}
+.like-item1::after{
+   background-image: url(../imags/اقتباس6.jpg); 
+}
+.like-item2::after{
+    background-image: url(../imags/اقتباس4.jpg);
+}
+.like-item3::after{
+    background-image: url(../imags/اقتباس3.jpg);
+}
+.like-item4::after{
+  background-image: url(../imags/اقباس2.jpg);
+}
+.like-item-img:hover::after{
+    width: 100%;
+    height: 100%;
+   visibility: visible;
+    transition: 2s;
+}
+.like-item-img:hover .item-icons{
+    visibility: visible;
+}
+.like-items:hover .like-item-name{
+   color: #815e2c;
+   transform: scale(1.05);
+}
+.latest-news-page{
+    height: 100vh;
+}
+.latest-news-h2{
+    padding: 30px 0;
+    transform: translateX(-40%);
+}
+.latest-news-item{
+    width: 32%;
+    height: 650px;
+}
+.latest-news-img{
+    width: 100%;
+    height: 500px;
+    background-size: cover;
+    border-radius: 10px;
+    transition: 1s;
+}
+.latest-news-img:hover{
+    transform: scale(1.03);
+}
+.news-img1{
+    background-image: url(../imags/book1.jpg);
+}
+.news-img2{
+    background-image: url(../imags/book12.jpg);
+}
+.news-img3{
+    background-image: url(../imags/book10.jpg);
+}
+.latest-news-text{
+    width: 100%;
+    margin-top: 20px;
+}
+.latest-news-tips{
+    font-size: 20px;
+}
+.latest-news-h3{
+    font-size: 28px;
+    margin: 10px 0;
+    color: #796156;
+}
+.latest-news-h3:hover{
+    color: #938470;
+}
+.latest-news-tips,.latest-news-p{
+       color: #8e816f;
+}
+.latest-news-p{
+    font-size: 22px;
+    width: 85%;
+    margin-bottom: 10px;
+}
+.read-more{
+   color: #a58565;
+    font-size: 28px;
+    display: block;
+    text-decoration: underline;
+}
+.read-more:hover{
+   transform:scale(1.06);
+   transition: .5s;
+}
+.page-icons{
+    width: 100%;
+    height: 450px;
+    background-color: #fbf8f1;
+    margin-top:8px;
+    position: relative;
+}
+.page-icons-section{
+    height: 450px;;
+  align-items:center;
+}
+.icons-item{
+    text-align: center;
+}
+.two-icons{
+    width: 120px;
+    height: 50px;
+    overflow: hidden;
+    position: relative;
+    margin-right: 35px;
+}
+.icon2{
+     color: #8d6a50;
+}
+.icon1,.icon2{
+    position: absolute;
+      font-size: 50px;
+}
+.icon1{  
+    color: #dfcbb1; 
+}
+.two-icons:hover {
+ transform: translateY(-10px);
+ transition: .5s;
+
+}
+.two-icons:hover .icon1{
+    z-index: 2;
+}
+.icons-item-h3{
+font-size: 28px;
+margin: 15px 0;
+color: #4e342e;
+}
+.icons-item-p{
+    font-size: 22px;
+    color:#6d6d6d;
+}
+footer{
+    width: 100%;
+    height: 650px;
+    background-color: #4e342e;
+    color: #fdfaf6;
+}
+.footer-container{
+    width: 80%;
+    margin: auto;
+}
+.footer-header{
+    width: 100%;
+    height: 150px;
+    padding-top: 60px;
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid  #fdfaf6;
+}
+.footer-h3{
+    font-size: 28px;
+    color: #eadbcb;
+    margin-bottom: 15px;
+}
+.footer-p{
+    font-size: 18px;
+    color: #d8c9b8;
+}
+.footer-subscribe-box input{
+    width: 290px;
+    padding: 20px;
+    border: none;
+    border-radius: 5px;
+    font-size: 15px;
+     margin-left: 5px;
+}
+.footer-btn{
+    border: none;
+    background-color: #8b5e3c;
+    color: #fff;
+    border-radius: 5px;
+    padding: 20px 25px;
+    font-size: 18px;  
+}
+.footer-btn:hover{
+    background-color: #eadbc8;
+    color: #4e342e;
+}
+.footer-header-icons i{
+    font-size: 28px;
+    color: #fdfaf6;
+    margin-left: 12px;
+}
+.footer-header-icons i:hover{
+    color: #eadbc8;
+}
+.footer-links{
+    width: 100%;
+    height: 430px;
+    border-bottom: 1px solid #fdfaf6;
+}
+.footer-logo{
+    padding-top: 160px;
+}
+.footer-logo-image img{
+    border-radius: 50%;
+}
+.footer-logo-h2{
+    color: #eadbc8;
+    font-size: 32px;
+    margin: 18px 10px;
+}
+.footer-section h4{
+    color: #eadbc8;
+    font-size: 25px;
+    margin: 100px 0 20px 0;
+    word-spacing: 4px;
+}
+.footer-section li{
+    margin-bottom: 15px;
+}
+.footer-section li a{
+    color: #fdfaf6;
+    font-size: 22px;
+    transition: .3s;
+}
+.footer-section li a:hover{
+    color: #eadbc8;
+    font-size: 24px;
+    text-decoration: underline;
+}
+.footer-bottom{
+    text-align: center;
+    margin-top: 20px;
+}
+.footer-bottom p{
+    color: #d8c9b8;
+    font-size: 20px;
+}
+.footer-bottom-p i,.footer-bottom-p a{
+    color: #c95a27;
+    font-size: 28px;
+    margin: 0 10px;
+    transition: .3s;
+}
+.footer-bottom-p a:hover{
+    font-size: 30px;
+    text-decoration: underline;
+}
+.footer-bottom-p i{
+    animation: change2 1s ease-in  infinite;
+}
+@keyframes change2{
+from{color: #4e342e;}
+to{ color: #c95a27;}
+}
+ nav .list{
+  border-bottom: 3px solid rgb(210, 143, 67);
+ padding-bottom: 53px;
+}
+nav .list a{
+ color:rgb(210, 143, 67);
+}
